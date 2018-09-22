@@ -1,1 +1,55 @@
-Welcome to the rapidleech wiki!
+# Welcome to the Rapidleech wiki!
+You will find information about Rapidleech here.
+
+## What Is Rapidleech ?
+
+**Rapidleech** is a fine server script that is able to download files from sites like Rapidshare,Megaupload & Other Filehosting Services via a server instead of your home Broadband Connection which speeds up the download process.
+
+**Rapid Leech** is a free server transfer script for use on various popular upload/download sites such as megaupload.com, Rapidshare.com and more than 45 others. The famous Rapidleech script transfers files from Rapidshare, Megaupload, Depositfiles.com, Easy-share.com, etc, via your fast servers connection speed and dumps the file on your server. You may then download these files from your server anytime later.
+
+Rapidleech script has being used by more than 5 million users worldwide and has being installed on more than 2000 servers. 
+
+**For webmasters**, if you have not tried the script before, download and install now and you will see how convenient the script can be. You may also generate income by offering your Rapidleech sites to end-users and earn income from advertising programs. Some webmasters are earning hundreds per day on the advertising program(Google and yahoo Ads) from their Rapidleech sites. Script installation is extremely easy and does not require any database. 
+
+**For end-users**, you may search on our forum for readily available installed scripts on servers worldwide. You may use them but please support these sites by visiting their sponsors or donate in order to keep these sites available. 
+
+**Rapidleech is evolving constantly, check back for more exciting news about Rapidleech script!**
+
+
+**NOTE**: This site is created to help you download one or two missing part of your downloaded, so you can open/view them immediately without having to wait hours and hours. If you need to download a lot of links then I recommend you go buy yourself a premium account.
+
+
+## Script Information
+. Easily transfer files from other servers to your server
+. Requires PHP (no MySQL required)
+. Currently works with: rapidshare, megaupload, MyTempDir, getfile.biz, webfile.ru
+. Loading % transfer bar displaying speed, how much downloaded & % complete
+. Cool user interface which runs on 1 php page
+. Proxy support
+. Send to email support
+. Save in x directory
+. File manager which stores info such as date added, comments etc.
+
+
+## Developed By
+The script was originally created by **Vyrus** who wrote the script in **russian**. The script then got modified by various people who then released copies, encrypted the source code and made so-called improvements.
+
+Current Developers : **Kloon** & **Eqbal**
+
+Website : http://www.rapidleech.com/[Rapidleech.com]
+
+## Currently Supports
+2shared.com , 4shared.com , adrive.com ,depositfiles.com ,downtown.vc ,easy-share.com ,filefactory.com ,fileflyer.com ,filego.net ,files.to ,gigasize.com ,ifolder.ru ,imageshack.us ,megashares.com ,megaupload.com ,netload.in ,rapidshare.com ,rapidshare.de ,savefile.com ,sendspace.com ,speedyshare.com ,turboupload.com ,uploaded.to ,uploading.com ,youtube.com ,zippyshare.com ,zshare.net
+
+
+## Requirements
+* A Server Where You can Use The Script
+* It Must Have PHP Safe Mode Off.
+* PHP Time Execution Limit Should Not Be There Or Should Be More Than 100 Seconds
+* Should Not Block Port 80
+
+
+## From:
+* https://web.archive.org/web/20090221114201/http://www.rapidleech.com:80/[rapidleech.com (2009)]
+* https://web.archive.org/web/20141004110842/http://wiki.rapidleech.com:80/Main_Page[wiki.rapidleech.com/Main_Page (2014)]
+* https://web.archive.org/web/20090221071232/http://rapidleech.info:80/rapidleech/[rapidleech.info/rapidleech/ (2009)]
