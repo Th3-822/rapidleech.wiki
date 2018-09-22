@@ -1,4 +1,4 @@
-# F.A.Q.
+# Frequently asked questions
 
 > How to chmod to 777?
 >> Well it depend on the ftp software you are using.
@@ -88,3 +88,4 @@
 ## From:
 * [rapidleech.info/rapidleech/faq/](https://web.archive.org/web/20090224143746/http://rapidleech.info:80/rapidleech/faq/)
 * [wiki.rapidleech.com/FAQ](https://web.archive.org/web/20140626122951/http://wiki.rapidleech.com/FAQ)
+* [FAQ by Worldsoft786](https://web.archive.org/web/20081211152049/http://www.rapidleech.com:80/index.php?showtopic=813)
