@@ -32,7 +32,7 @@ Rapidleech script has being used by more than 5 million users worldwide and has 
 
 
 ## Developed By
-The script was originally created by **Vyrus** who wrote the script in **russian**. The script then got modified by various people who then released copies, encrypted the source code and made so-called improvements.
+The script was originally created by **Vyrus** who wrote the script in **https://web.archive.org/web/20130723035452/http://rapidgetpro.ru:80/[russian]**. The script then got modified by various people who then released copies, encrypted the source code and made so-called improvements.
 
 Current Developers : **Kloon** & **Eqbal**
 
