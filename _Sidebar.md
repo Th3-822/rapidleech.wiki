@@ -25,3 +25,8 @@
 [Roadmap for Version 2.4](https://web.archive.org/web/20140122225446/http://wiki.rapidleech.com:80/Roadmap)
 
 [Knowledge Base](https://web.archive.org/web/20140121060721/http://wiki.rapidleech.com:80/Knowledge_Base)
+
+Google Code Archive:
+> [Rapidleech v2.3](https://code.google.com/archive/p/rapidleech/)
+>
+> [Rapidleech v3 Dev](https://code.google.com/archive/p/rapidleech-dev/)
